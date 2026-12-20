@@ -1,8 +1,8 @@
 # Wallpapers
 
-Papéis de parede da marca Toletus, para desktop e mobile.
+Toletus brand wallpapers for desktop and mobile.
 
-_Em breve._ Adicione aqui os arquivos por resolução, por exemplo:
+_Coming soon._ Add files here by resolution, for example:
 
 ```
 wallpapers/
@@ -10,5 +10,5 @@ wallpapers/
 └── mobile/    1179×2556 (iPhone), 1080×2340 (Android)
 ```
 
-Sugestão de nomenclatura: `toletus-wallpaper-<tema>-<largura>x<altura>.png`
-(por exemplo `toletus-wallpaper-carbono-1920x1080.png`).
+Suggested naming: `toletus-wallpaper-<theme>-<width>x<height>.png`
+(for example `toletus-wallpaper-carbon-1920x1080.png`).
