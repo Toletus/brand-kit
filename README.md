@@ -2,7 +2,7 @@
 
 Toletus brand assets: full logo, symbol, wordmark and print sheet, in SVG, PNG and vector PDF.
 
-`index.html` is the complete brand system page (in Portuguese), with usage rules, measured contrast and tokens.
+`index.html` is the brand kit page (in Portuguese): usage rules, measured contrast, tokens and every download in one place. It is live at https://toletus.github.io/brand-kit/.
 
 ---
 
@@ -27,7 +27,7 @@ Core rule: **the symbol lights up, the structure holds.**
 
 ```
 brand-kit/
-├── index.html   Brand system (full page)
+├── index.html   Brand kit page (usage rules and downloads)
 ├── logo/        Full lockup (symbol + wordmark), vertical and horizontal
 ├── wordmark/    Name only, no symbol
 ├── symbol/      Symbol only, app icon and .ico favicons
