@@ -1,8 +1,8 @@
-# Toletus · Brand Kit
+# Toletus · Brand System
 
 Toletus brand assets: full logo, symbol, wordmark and print sheet, in SVG, PNG and vector PDF.
 
-`index.html` is the complete brand system page (in Portuguese), with usage rules, measured contrast and tokens.
+`index.html` is the brand system page (in Portuguese), with usage rules, measured contrast, tokens and every download. It is live at https://toletus.github.io/brand-system/.
 
 ---
 
@@ -26,7 +26,7 @@ Core rule: **the symbol lights up, the structure holds.**
 ## Structure
 
 ```
-brand-kit/
+brand-system/
 ├── index.html   Brand system (full page)
 ├── logo/        Full lockup (symbol + wordmark), vertical and horizontal
 ├── wordmark/    Name only, no symbol
@@ -79,6 +79,10 @@ Each symbol version ships a multi-resolution `.ico` (16 to 256 px). The generic 
 - On graphite, orange only reaches 3.45:1. On the enclosure, prefer the laser-engraved mono version.
 
 ---
+
+## Download
+
+The whole kit in one file: [toletus-brand-kit.zip](https://github.com/Toletus/brand-system/releases/latest/download/toletus-brand-kit.zip). It is rebuilt automatically on every change to `main` and holds `logo/`, `wordmark/`, `symbol/`, `print/` and this README.
 
 ## Formats
 
