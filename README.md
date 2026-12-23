@@ -1,6 +1,6 @@
 # Toletus · Brand System
 
-Toletus brand assets: full logo, symbol, wordmark, product wordmarks and print sheet, in SVG, PNG and vector PDF.
+Toletus brand assets: full logo, symbol, wordmark, product wordmarks and print sheet, in SVG, PNG and vector PDF, plus Illustrator files for the full logo.
 
 `index.html` is the brand system page (in Portuguese), with usage rules, measured contrast, tokens and every download. It is live at https://toletus.github.io/brand-system/.
 
@@ -105,6 +105,7 @@ The whole kit in one file: [toletus-brand-kit.zip](https://github.com/Toletus/br
 - **SVG**: vector, for web and screens. Transparent background.
 - **PNG**: bitmap with transparency, 4096 px on the longest side.
 - **PDF**: outlined vector, for print (`logo/`, `wordmark/` and `products/` folders).
+- **AI**: PDF-based vector for Adobe Illustrator, RGB, transparent background (`logo/` folder).
 - **ICO**: multi-resolution favicon, 16 to 256 px.
 
 ## Print
