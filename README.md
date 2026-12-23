@@ -32,6 +32,7 @@ brand-system/
 ├── wordmark/    Name only, no symbol
 ├── symbol/      Symbol only, app icon and .ico favicons
 ├── products/    Product wordmarks (LiteNet 4)
+├── pcb/         One-ink marks for PCB silkscreen (Brazil flag)
 ├── print/       Multi-page PDF ready for print vendors
 ├── wallpapers/  Wallpapers (coming soon)
 └── social/      Social media templates (coming soon)
@@ -83,6 +84,20 @@ Each symbol version ships a multi-resolution `.ico` (16 to 256 px). The generic 
 - Only the "4" takes orange (`#F04C23`). The name "LiteNet" stays graphite or white.
 - Use the `silk` files for PCB silkscreen, laser engraving and any use under 240 px wide.
 - Minimum silkscreen width: **12 mm**.
+
+---
+
+### pcb/ · one-ink marks for boards
+
+| File | Use |
+|---|---|
+| `brazil-flag-silk-white` | Brazil flag in one ink, white. PCB silkscreen on dark solder mask. |
+| `brazil-flag-silk-graphite` | Same drawing in graphite, for light surfaces and laser engraving. |
+
+- Official proportions (20 × 14 modules): filled rectangle, open rhombus, filled disc and open band. **No stars and no motto**: they do not survive at silkscreen sizes.
+- Built for **10 × 7 mm** (band gap of 0.25 mm). Do not go smaller; check the vendor's minimum silkscreen gap.
+- SVG only, in the same path format as the logos (absolute `M`, `L`, `Z`), so a board's `tools/logo.py` reads it as is. `genbandeira.py` regenerates the white file.
+- First used on the Toletus Power 12 (back side, between the site and the input/output lines).
 
 ---
 

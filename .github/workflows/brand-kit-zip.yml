@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Build the zip
-        run: zip -r toletus-brand-kit.zip logo wordmark symbol products print README.md
+        run: zip -r toletus-brand-kit.zip logo wordmark symbol products pcb print README.md
       - name: Publish to the rolling release
         env:
           GH_TOKEN: ${{ github.token }}
