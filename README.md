@@ -1,6 +1,6 @@
 # Toletus · Brand System
 
-Toletus brand assets: full logo, symbol, wordmark and print sheet, in SVG, PNG and vector PDF.
+Toletus brand assets: full logo, symbol, wordmark, product wordmarks and print sheet, in SVG, PNG and vector PDF.
 
 `index.html` is the brand system page (in Portuguese), with usage rules, measured contrast, tokens and every download. It is live at https://toletus.github.io/brand-system/.
 
@@ -31,6 +31,7 @@ brand-system/
 ├── logo/        Full lockup (symbol + wordmark), vertical and horizontal
 ├── wordmark/    Name only, no symbol
 ├── symbol/      Symbol only, app icon and .ico favicons
+├── products/    Product wordmarks (LiteNet 4)
 ├── print/       Multi-page PDF ready for print vendors
 ├── wallpapers/  Wallpapers (coming soon)
 └── social/      Social media templates (coming soon)
@@ -68,6 +69,21 @@ The symbol alone, without the name, for favicons, app icons, avatars and small s
 
 Each symbol version ships a multi-resolution `.ico` (16 to 256 px). The generic `favicon.ico` uses the app icon. Usage: `<link rel="icon" href="favicon.ico">`.
 
+### products/litenet4/ · LiteNet 4 wordmark
+
+| File | Use |
+|---|---|
+| `litenet4-wordmark-on-light` | Graphite name, orange "4". Light backgrounds. **Default.** |
+| `litenet4-wordmark-on-dark` | White name, orange "4". Carbon or dark photos. |
+| `litenet4-wordmark-mono-graphite` | All graphite (1 ink), on light backgrounds. |
+| `litenet4-wordmark-mono-white` | All white (1 ink), on dark backgrounds. |
+| `litenet4-wordmark-silk-graphite` | Simplified "4", all graphite. Silkscreen, laser and small sizes on light surfaces. |
+| `litenet4-wordmark-silk-white` | Simplified "4", all white. Silkscreen, laser and small sizes on dark surfaces. |
+
+- Only the "4" takes orange (`#F04C23`). The name "LiteNet" stays graphite or white.
+- Use the `silk` files for PCB silkscreen, laser engraving and any use under 240 px wide.
+- Minimum silkscreen width: **12 mm**.
+
 ---
 
 ## Quick rules
@@ -82,13 +98,13 @@ Each symbol version ships a multi-resolution `.ico` (16 to 256 px). The generic 
 
 ## Download
 
-The whole kit in one file: [toletus-brand-kit.zip](https://github.com/Toletus/brand-system/releases/latest/download/toletus-brand-kit.zip). It is rebuilt automatically on every change to `main` and holds `logo/`, `wordmark/`, `symbol/`, `print/` and this README.
+The whole kit in one file: [toletus-brand-kit.zip](https://github.com/Toletus/brand-system/releases/latest/download/toletus-brand-kit.zip). It is rebuilt automatically on every change to `main` and holds `logo/`, `wordmark/`, `symbol/`, `products/`, `print/` and this README.
 
 ## Formats
 
 - **SVG**: vector, for web and screens. Transparent background.
 - **PNG**: bitmap with transparency, 4096 px on the longest side.
-- **PDF**: outlined vector, for print (`logo/` and `wordmark/` folders).
+- **PDF**: outlined vector, for print (`logo/`, `wordmark/` and `products/` folders).
 - **ICO**: multi-resolution favicon, 16 to 256 px.
 
 ## Print
